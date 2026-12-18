@@ -1,1 +1,20 @@
+# Dehydrator Cabinet Assembly (Onshape CAD)
 
+3D CAD assembly and accompanying 2D drawing sheets for a multi-tray cabinet enclosure with a hinged outer door, modeled in **Onshape**.
+
+## Overview
+- **CAD Platform:** Onshape (Cloud-based parametric 3D CAD)
+- **Assembly:** Multi-tray interior rack layout (5 mesh/perforated trays visible) housed inside a rounded-edge cabinet enclosure with a side-hinged door
+- **Included Tabs / Deliverables:**
+  - `Part Studio 1` — Base part geometry
+  - `Assembly 1` — Full cabinet & tray assembly (14 instances)
+  - `Assembly 1 Drawing 1`, `Assembly 1 Drawing 2`, `Drawing 1` — 2D orthographic/detail drawing sheets
+
+## Repository Contents
+- Screenshots / renders of the cabinet assembly
+- Exported CAD files (e.g., `.STEP` / `.IGES` / `.STL`, if added)
+- Exported 2D drawing sheets (`.PDF` / `.DXF`, if added)
+
+## Notes
+- Created as part of a final-year Mechanical Engineering project (Hybrid Solar-Electric Vegetable Dehydrator).
+- Exact material specs, tolerances, and BOM details can be linked from the live Onshape document if shared publicly.
